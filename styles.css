@@ -1,0 +1,79 @@
+﻿:root {
+  color-scheme: dark;
+  --bg-top: #0f1728;
+  --bg-bottom: #060913;
+  --frame: #18243d;
+  --frame-glow: rgba(91, 210, 255, 0.25);
+  --text: #f6f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, rgba(48, 109, 179, 0.3), transparent 40%),
+    linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+  color: var(--text);
+  font-family: "Trebuchet MS", "Verdana", sans-serif;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+body::before {
+  background:
+    linear-gradient(
+      120deg,
+      rgba(255, 255, 255, 0.04) 0%,
+      rgba(255, 255, 255, 0.01) 22%,
+      transparent 22%,
+      transparent 100%
+    );
+  mix-blend-mode: screen;
+}
+
+body::after {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.3;
+}
+
+.app-shell {
+  display: grid;
+  place-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding: 20px;
+}
+
+#game-canvas {
+  display: block;
+  width: min(96vw, 1280px);
+  height: auto;
+  max-height: calc(100vh - 40px);
+  border: 2px solid var(--frame);
+  border-radius: 24px;
+  background: #050812;
+  box-shadow:
+    0 24px 80px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    0 0 32px var(--frame-glow);
+}

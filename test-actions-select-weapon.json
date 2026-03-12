@@ -1,0 +1,984 @@
+{
+    "steps":  [
+                  {
+                      "buttons":  [
+                                      "enter"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "left"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+                                      "up"
+                                  ],
+                      "frames":  16
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  8
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  30
+                  },
+                  {
+                      "buttons":  [
+                                      "left_mouse_button"
+                                  ],
+                      "frames":  2,
+                      "mouse_x":  315,
+                      "mouse_y":  345
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "right"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  },
+                  {
+                      "buttons":  [
+                                      "down"
+                                  ],
+                      "frames":  12
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  10
+                  },
+                  {
+                      "buttons":  [
+                                      "space"
+                                  ],
+                      "frames":  2
+                  },
+                  {
+                      "buttons":  [
+
+                                  ],
+                      "frames":  14
+                  }
+              ]
+}
